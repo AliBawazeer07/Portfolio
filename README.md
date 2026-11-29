@@ -6,12 +6,11 @@ A digital creator and community voice based in Hyderabad, Telangana, India. This
 
 - **Live portfolio:** https://alibawazeer07.github.io/Portfolio/
 - **Instagram:** https://www.instagram.com/alyontheway07
-- **GitHub:** https://github.com/AliBawazeer07
 - **WhatsApp (collaborations & PR):** +91 78420 78062
 
 ## Technology
 
-Plain HTML, CSS and JavaScript. No build step, framework or package installation is required. The site is designed for GitHub Pages and deploys from the root of the `main` branch.
+Plain HTML, CSS and JavaScript. No build step, framework or package installation is required. The site is designed for static hosting and deploys from the root of the `main` branch.
 
 ## Repository structure
 
@@ -26,20 +25,12 @@ Plain HTML, CSS and JavaScript. No build step, framework or package installation
 - Update text, links, FAQ answers and structured data in `index.html`.
 - Update design tokens and responsive styling in `css/style.css`.
 - Update the six rotating role labels and interactions in `js/main.js`.
-- Add an approved portrait to `assets/`, then replace the portrait placeholder in the hero section and update the social preview image if desired.
+- The approved portrait is used in the hero and About Me sections with responsive WebP sources and JPEG fallbacks.
 - Add real video links or embeds in the My Work section when they are ready. Current project tiles are explicitly marked placeholders.
 
 ## Deploy from Termux
 
-For a fresh local copy:
-
-```bash
-pkg install git -y
-git clone https://github.com/AliBawazeer07/Portfolio.git
-cd Portfolio
-```
-
-After making changes:
+From an existing local checkout, after making changes:
 
 ```bash
 git add .
@@ -63,4 +54,4 @@ To monitor indexing, add the GitHub Pages URL as a URL-prefix property in Google
 
 ## Content accuracy
 
-No audience figures, project totals, awards, testimonials or partnership claims are published. The portrait and individual project showcase areas remain clearly marked placeholders until authentic assets and links are supplied.
+No audience figures, project totals, awards, testimonials or partnership claims are published. Individual project showcase tiles remain clearly marked placeholders until authentic project links are supplied.
