@@ -25,7 +25,7 @@ Plain HTML, CSS and JavaScript. No build step, framework or package installation
 - Update text, links, FAQ answers and structured data in `index.html`.
 - Update design tokens and responsive styling in `css/style.css`.
 - Update the six rotating role labels and interactions in `js/main.js`.
-- The approved portrait is used in the hero and About Me sections with responsive WebP sources and JPEG fallbacks.
+- The supplied portrait has been prepared as responsive WebP and JPEG variants. Add the files from the accompanying portrait-assets ZIP into `assets/` so the hero, About Me and social preview images resolve.
 - Add real video links or embeds in the My Work section when they are ready. Current project tiles are explicitly marked placeholders.
 
 ## Deploy from Termux
